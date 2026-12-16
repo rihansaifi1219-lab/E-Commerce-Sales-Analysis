@@ -1,0 +1,31 @@
+﻿order_id,order_date,customer_id,customer_name,city,category,product_name,quantity,unit_price,payment_method,order_status
+1001,2026-01-03,C001,Aarav Sharma,Meerut,Electronics,Wireless Mouse,2,499,UPI,Delivered
+1002,2026-01-04,C002,Priya Verma,Delhi,Fashion,Cotton T-Shirt,3,399,Card,Delivered
+1003,2026-01-05,C003,Rahul Singh,Noida,Home,Water Bottle,1,299,Cash,Delivered
+1004,2026-01-06,C004,Neha Gupta,Meerut,Electronics,Keyboard,1,899,UPI,Cancelled
+1005,2026-01-08,C005,Aman Khan,Ghaziabad,Fashion,Jeans,2,1199,Card,Delivered
+1006,2026-01-10,C001,Aarav Sharma,Meerut,Home,Desk Lamp,1,699,UPI,Delivered
+1007,2026-01-12,C006,Simran Kaur,Delhi,Beauty,Face Wash,2,249,Cash,Returned
+1008,2026-01-14,C007,Mohit Jain,Noida,Electronics,Headphones,1,1499,UPI,Delivered
+1009,2026-01-16,C008,Isha Malik,Meerut,Fashion,Kurti,2,799,Card,Delivered
+1010,2026-01-18,C002,Priya Verma,Delhi,Home,Bedsheet,1,999,UPI,Delivered
+1011,2026-01-20,C009,Karan Yadav,Hapur,Electronics,Power Bank,2,899,Cash,Delivered
+1012,2026-01-22,C010,Pooja Das,Noida,Beauty,Shampoo,3,349,UPI,Delivered
+1013,2026-01-24,C003,Rahul Singh,Noida,Fashion,Sports Shoes,1,1799,Card,Cancelled
+1014,2026-01-26,C005,Aman Khan,Ghaziabad,Home,Wall Clock,1,599,UPI,Delivered
+1015,2026-01-28,C006,Simran Kaur,Delhi,Electronics,USB Cable,4,199,Cash,Delivered
+1016,2026-02-02,C011,Riya Ahmed,Meerut,Beauty,Moisturizer,2,499,UPI,Delivered
+1017,2026-02-04,C007,Mohit Jain,Noida,Home,Pillow,2,399,Card,Delivered
+1018,2026-02-06,C008,Isha Malik,Meerut,Electronics,Bluetooth Speaker,1,1299,UPI,Returned
+1019,2026-02-08,C009,Karan Yadav,Hapur,Fashion,Hoodie,1,999,Cash,Delivered
+1020,2026-02-10,C010,Pooja Das,Noida,Home,Storage Box,3,299,UPI,Delivered
+1021,2026-02-12,C001,Aarav Sharma,Meerut,Beauty,Sunscreen,1,599,Card,Delivered
+1022,2026-02-14,C004,Neha Gupta,Meerut,Fashion,Handbag,1,1499,UPI,Delivered
+1023,2026-02-16,C011,Riya Ahmed,Meerut,Electronics,Webcam,1,1899,Card,Delivered
+1024,2026-02-18,C002,Priya Verma,Delhi,Beauty,Lip Balm,2,199,Cash,Delivered
+1025,2026-02-20,C005,Aman Khan,Ghaziabad,Electronics,Smart Watch,1,2499,UPI,Delivered
+1026,2026-02-22,C003,Rahul Singh,Noida,Home,Curtains,2,899,Card,Delivered
+1027,2026-02-24,C006,Simran Kaur,Delhi,Fashion,Scarf,2,299,UPI,Cancelled
+1028,2026-02-26,C010,Pooja Das,Noida,Electronics,Charger,2,399,Cash,Delivered
+1029,2026-02-28,C008,Isha Malik,Meerut,Beauty,Body Lotion,1,449,UPI,Delivered
+1030,2026-03-02,C009,Karan Yadav,Hapur,Home,Lunch Box,2,349,Card,Delivered
